@@ -79,7 +79,7 @@ export default class PermohonanService extends BaseService<
             ) >= dateToMillisLocal(tanggal.akhir)
         )
 
-        return fPermohonan[0] || null
+        return fPermohonan[0] || {}
     }
 
     async create(data: any): Promise<any> {

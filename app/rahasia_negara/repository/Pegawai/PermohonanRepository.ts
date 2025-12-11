@@ -39,7 +39,7 @@ export default class PermohonanRepository extends BaseRepository<PermohonanModel
 
 	async checkData(data: Partial<any>, withTanggal: Boolean = true): Promise<PermohonanModel[]> {
 		const query	=	this.model.query().select(
-			'id', 'pegawai_id', 'tanggal_pengajuan'
+			'id', 'pegawai_id', 'tanggal_pengajuan', 'status'
 		).where('pegawai_id', data.pegawai_id)
 
 		if (withTanggal) query.whereBetween('tanggal_pengajuan', [data.awal, data.akhir])
