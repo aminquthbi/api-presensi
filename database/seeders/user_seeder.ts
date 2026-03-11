@@ -130,6 +130,14 @@ export default class UserSeeder extends BaseSeeder {
                     email: "endah@kukarkab.go.id",
                     lat: "-0.4569646",
                     long: "117.0018312",
+                },
+                {
+                    nama: "Amin",
+                    username: "amin",
+                    no_hp: "6287880506028",
+                    email: "amin@kukarkab.go.id",
+                    lat: "-0.4569646",
+                    long: "117.0018312",
                 }
             ]
 
