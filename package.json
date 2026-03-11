@@ -10,7 +10,7 @@
     "migrate:run": "node ace migration:run",
     "db:seed": "node ace db:seed --files database/seeders/index_seeder.ts",
     "key:generate": "node ace generate:key",
-    "start": "node bin/server.js",
+    "start": "node build/server.js",
     "build": "node ace build --ignore-ts-errors",
     "dev": "node ace serve --hmr",
     "test": "node ace test",
