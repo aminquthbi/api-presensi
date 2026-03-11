@@ -12,6 +12,7 @@
     "key:generate": "node ace generate:key",
     "start": "node build/server.js",
     "build": "node ace build --ignore-ts-errors",
+    "prod": "npm run build && node build/server.js",
     "dev": "node ace serve --hmr",
     "test": "node ace test",
     "lint": "eslint .",
